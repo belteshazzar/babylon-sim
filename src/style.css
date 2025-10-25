@@ -1,0 +1,32 @@
+ body { font-family: system-ui, sans-serif; margin:0; display:flex; height:100vh; }
+  #sidebar { width: 410px; background:#111; color:#eee; padding:12px; overflow:auto; }
+  #sidebar h2 { margin:10px 0; font-size:18px; }
+  #sidebar button, #sidebar select { margin:4px 2px; padding:8px 10px; background:#333; color:#eee; border:1px solid #555; border-radius:6px; cursor:pointer; }
+  #sidebar button:hover { background:#444; }
+  #stats { margin-top:10px; font-size:13px; line-height:1.4; }
+  #canvasWrap { flex:1; display:flex; align-items:center; justify-content:center; background:#1a1a1a; }
+  canvas { image-rendering: pixelated; border:1px solid #444; }
+
+  #workersPanel, #jobsPanel { font-size: 13px; }
+  .listRow { display:flex; align-items:center; gap:6px; padding:6px 8px; margin:4px 0;
+             background:#1c1c1c; border:1px solid #333; border-radius:6px; cursor:pointer; }
+  .listRow:hover { background:#232323; }
+  .badge { display:inline-block; padding:2px 6px; border-radius:10px; font-size:12px; border:1px solid #555; }
+  .role-CanalBuilder { background:#073a3a; color:#78ffff; border-color:#146a6a; }
+  .role-Farmer      { background:#3a3607; color:#fff36b; border-color:#6a6514; }
+  .role-Porter      { background:#3a1f07; color:#ffb978; border-color:#6a4314; }
+  .role-Miller      { background:#2c1f3a; color:#d3b8ff; border-color:#5c4a73; }
+  .role-ClayDigger  { background:#2e2e2e; color:#b0b0b0; border-color:#555; }
+  .role-WaterCarrier{ background:#072b46; color:#86c8ff; border-color:#0d4975; }
+  .role-StrawCutter { background:#3a2f07; color:#ffe28a; border-color:#6a5814; }
+  .role-Brickmaker  { background:#4a2c19; color:#ffbe9f; border-color:#6e3e23; }
+  .role-KilnOperator{ background:#3b1d1d; color:#ff9a9a; border-color:#6a2f2f; }
+  .role-Builder     { background:#1f3a07; color:#b7ff7f; border-color:#3f6a14; }
+  .role-BitumenCollector { background:#1d1d3b; color:#c2b3ff; border-color:#353570; }
+  .role-FuelGatherer     { background:#3b2b1d; color:#ffd7a6; border-color:#6a4b2f; }
+  .jobBadge { background:#2a2a2a; color:#ddd; }
+  .small { color:#999; }
+  .selectedRow { outline:2px solid #888; }
+
+  .legend { display:grid; grid-template-columns: 18px auto; gap:6px; align-items:center; margin:8px 0; }
+  .swatch { width:16px; height:16px; border-radius:3px; border:1px solid #555; }

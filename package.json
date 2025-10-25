@@ -1,0 +1,25 @@
+{
+  "name": "babylon-sim",
+  "version": "0.0.1",
+  "description": "ancient babylon city sim",
+  "homepage": "https://github.com/belteshazzar/babylon-sim#readme",
+  "bugs": {
+    "url": "https://github.com/belteshazzar/babylon-sim/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/belteshazzar/babylon-sim.git"
+  },
+  "license": "BSD-2-Clause",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.12"
+  }
+}

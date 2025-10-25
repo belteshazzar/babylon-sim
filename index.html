@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Babylon Simulator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+</head>
+<body>
+  <div id="sidebar">
+    <h2>Babylon Simulator</h2>
+
+    <div>
+      <strong>Place tiles:</strong><br/>
+      <select id="tileSelect">
+        <optgroup label="Infrastructure">
+          <option value="road">Road</option>
+          <option value="canal">Canal (manual)</option>
+          <option value="bridge">Bridge</option>
+          <option value="wall">City wall</option>
+          <option value="gate">Gate</option>
+          <option value="wharf">Wharf</option>
+        </optgroup>
+        <optgroup label="Farming">
+          <option value="field">Farm field</option>
+          <option value="reedbed">Reed Bed</option>
+          <option value="woodlot">Woodlot</option>
+        </optgroup>
+        <optgroup label="Brickmaking & resources">
+          <option value="claypit">Clay Pit</option>
+          <option value="bitumen_pit">Bitumen Pit</option>
+          <option value="brickyard">Brick Yard</option>
+          <option value="kiln">Kiln</option>
+        </optgroup>
+        <optgroup label="Buildings (construction sites)">
+          <option value="site_granary">Granary (construction)</option>
+          <option value="site_mill">Mill (construction)</option>
+        </optgroup>
+      </select>
+      <button id="paintBtn">Place</button>
+      <button id="eraseBtn">Erase</button>
+      <button id="inspectBtn">Inspect</button>
+    </div>
+
+    <div style="margin-top:8px;">
+      <strong>Add workers:</strong><br/>
+      <button class="addWorker" data-role="CanalBuilder">+ Canal builder</button>
+      <button class="addWorker" data-role="Farmer">+ Farmer</button>
+      <button class="addWorker" data-role="Porter">+ Porter</button>
+      <button class="addWorker" data-role="Miller">+ Miller</button>
+      <button class="addWorker" data-role="ClayDigger">+ Clay digger</button>
+      <button class="addWorker" data-role="WaterCarrier">+ Water carrier</button>
+      <button class="addWorker" data-role="StrawCutter">+ Straw cutter</button>
+      <button class="addWorker" data-role="Brickmaker">+ Brickmaker</button>
+      <button class="addWorker" data-role="KilnOperator">+ Kiln operator</button>
+      <button class="addWorker" data-role="BitumenCollector">+ Bitumen collector</button>
+      <button class="addWorker" data-role="FuelGatherer">+ Fuel gatherer</button>
+      <button class="addWorker" data-role="Builder">+ Builder</button>
+    </div>
+
+    <div style="margin-top:8px;">
+      <strong>Overlays:</strong><br/>
+      <button id="overlayIrr">Irrigation</button>
+      <button id="overlayJobs">Jobs</button>
+      <button id="overlayPathsAll">Paths</button>
+      <button id="overlayTrails">Trails</button>
+      <button id="overlayCanalHealth">Canal health</button>
+    </div>
+
+    <div style="margin-top:8px;">
+      <strong>Actions:</strong><br/>
+      <button id="sowNowBtn">Sow fields now</button>
+    </div>
+
+    <div id="stats"></div>
+
+    <h2>Cell Info</h2>
+    <div id="cellInfo"><em>Click any tile to see details, needs, and background.</em></div>
+
+    <h2>Workers</h2>
+    <div id="workersPanel"><em>No workers yet</em></div>
+
+    <h2>Jobs</h2>
+    <div id="jobsPanel"><em>No jobs yet</em></div>
+
+
+    <h2>Legend</h2>
+    <div class="legend"><div class="swatch" style="background:#3ba7f5"></div>River</div>
+    <div class="legend"><div class="swatch" style="background:#4ec3ff"></div>Canal</div>
+    <div class="legend"><div class="swatch" style="background:#7d5a3b"></div>Road</div>
+    <div class="legend"><div class="swatch" style="background:#84b74d"></div>Farm field</div>
+    <div class="legend"><div class="swatch" style="background:#268a4a"></div>Reed Bed</div>
+    <div class="legend"><div class="swatch" style="background:#4b7a3d"></div>Woodlot</div>
+    <div class="legend"><div class="swatch" style="background:#6b523a"></div>Clay Pit</div>
+    <div class="legend"><div class="swatch" style="background:#5b4c3b"></div>Bitumen Pit</div>
+    <div class="legend"><div class="swatch" style="background:#a0663a"></div>Brick Yard</div>
+    <div class="legend"><div class="swatch" style="background:#7a2f2f"></div>Kiln</div>
+    <div class="legend"><div class="swatch" style="background:#8e7f45"></div>Construction site</div>
+    <div class="legend"><div class="swatch" style="background:#c9a33c"></div>Granary</div>
+    <div class="legend"><div class="swatch" style="background:#8f8fea"></div>Mill</div>
+  </div>
+
+  <div id="canvasWrap"><canvas id="map" width="900" height="600"></canvas></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
